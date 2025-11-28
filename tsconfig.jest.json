@@ -1,0 +1,17 @@
+{
+    "extends": "./tsconfig.json",
+    "compilerOptions": {
+        "jsx": "react",
+        "esModuleInterop": true,
+        "types": [
+            "jest",
+            "@testing-library/jest-dom"
+        ]
+    },
+    "include": [
+        "**/*.test.ts",
+        "**/*.test.tsx",
+        "**/__tests__/**/*",
+        "jest.setup.js"
+    ]
+}

@@ -1,0 +1,53 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - img [ref=e10]
+        - heading "Join the Guild" [level=1] [ref=e12]
+        - paragraph [ref=e13]: Begin your journey into the arcane
+      - generic [ref=e17]:
+        - generic [ref=e18]:
+          - generic [ref=e19]: True Name
+          - generic [ref=e20]:
+            - generic:
+              - img
+            - textbox "True Name" [ref=e21]:
+              - /placeholder: Merlin the Wise
+        - generic [ref=e22]:
+          - generic [ref=e23]: Email Address
+          - generic [ref=e24]:
+            - generic:
+              - img
+            - textbox "Email Address" [ref=e25]:
+              - /placeholder: wizard@nexora.ai
+        - generic [ref=e26]:
+          - generic [ref=e27]: Secret Key
+          - generic [ref=e28]:
+            - generic:
+              - img
+            - textbox "Secret Key" [ref=e29]:
+              - /placeholder: ••••••••
+          - paragraph [ref=e30]: Must be at least 8 runes long
+        - generic [ref=e31]:
+          - generic [ref=e32]: Confirm Key
+          - generic [ref=e33]:
+            - generic:
+              - img
+            - textbox "Confirm Key" [ref=e34]:
+              - /placeholder: ••••••••
+        - button "Create Account" [ref=e35]:
+          - generic [ref=e38]: Create Account
+        - paragraph [ref=e40]:
+          - text: Already a member?
+          - link "Enter Portal" [ref=e41] [cursor=pointer]:
+            - /url: /login
+      - paragraph [ref=e42]:
+        - text: By joining, you swear an oath to the
+        - text: Code of Conduct and Privacy Scrolls
+  - button "Open Next.js Dev Tools" [ref=e48] [cursor=pointer]:
+    - img [ref=e49]
+  - alert [ref=e52]
+```

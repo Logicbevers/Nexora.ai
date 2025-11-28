@@ -1,0 +1,54 @@
+﻿components/auth/LoginForm.test.tsx(16,49): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/auth/LoginForm.test.tsx(17,52): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/auth/LoginForm.test.tsx(18,66): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/auth/LoginForm.test.tsx(51,68): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/auth/LoginForm.test.tsx(65,49): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/auth/LoginForm.test.tsx(72,28): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/auth/LoginForm.test.tsx(73,41): error TS2339: Property 'toHaveAttribute' does not exist on type 'JestMatchers<HTMLAnchorElement | null>'.
+components/auth/UserMenu.test.tsx(22,47): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/auth/UserMenu.test.tsx(23,54): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/auth/UserMenu.test.tsx(29,40): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/auth/UserMenu.test.tsx(38,45): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/auth/UserMenu.test.tsx(39,46): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/auth/UserMenu.test.tsx(40,46): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/auth/UserMenu.test.tsx(48,45): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/auth/UserMenu.test.tsx(51,51): error TS2339: Property 'toBeInTheDocument' does not exist on type 'Matchers<void, HTMLElement | null>'.
+components/dashboard/AgentCard.test.tsx(10,44): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/dashboard/AgentCard.test.tsx(11,66): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/dashboard/AgentCard.test.tsx(12,54): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/dashboard/AgentCard.test.tsx(18,39): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/dashboard/AgentCard.test.tsx(26,29): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/dashboard/AgentCard.test.tsx(32,41): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/dashboard/AgentCard.test.tsx(38,45): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/dashboard/AgentCard.test.tsx(68,53): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/dashboard/AgentCard.test.tsx(69,53): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/dashboard/AgentCard.test.tsx(70,50): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/dashboard/AgentCard.test.tsx(76,38): error TS2339: Property 'toHaveClass' does not exist on type 'JestMatchers<ChildNode | null>'.
+components/landing/FeaturesSection.tsx(128,29): error TS2322: Type '{ hidden: { opacity: number; y: number; }; visible: { opacity: number; y: number; transition: { type: string; damping: number; stiffness: number; }; }; }' is not assignable to type 'Variants'.
+  Property 'visible' is incompatible with index signature.
+    Type '{ opacity: number; y: number; transition: { type: string; damping: number; stiffness: number; }; }' is not assignable to type 'Variant'.
+      Type '{ opacity: number; y: number; transition: { type: string; damping: number; stiffness: number; }; }' is not assignable to type 'TargetAndTransition'.
+        Type '{ opacity: number; y: number; transition: { type: string; damping: number; stiffness: number; }; }' is not assignable to type '{ transition?: Transition<any> | undefined; transitionEnd?: ResolvedValues | undefined; }'.
+          Types of property 'transition' are incompatible.
+            Type '{ type: string; damping: number; stiffness: number; }' is not assignable to type 'Transition<any> | undefined'.
+              Type '{ type: string; damping: number; stiffness: number; }' is not assignable to type 'TransitionWithValueOverrides<any>'.
+                Type '{ type: string; damping: number; stiffness: number; }' is not assignable to type 'ValueAnimationTransition<any>'.
+                  Types of property 'type' are incompatible.
+                    Type 'string' is not assignable to type 'AnimationGeneratorType | undefined'.
+components/landing/LandingHero.tsx(26,33): error TS2322: Type '{ color: string; density: number; }' is not assignable to type 'IntrinsicAttributes & ParticleBackgroundProps'.
+  Property 'color' does not exist on type 'IntrinsicAttributes & ParticleBackgroundProps'. Did you mean 'colors'?
+components/landing/LandingHero.tsx(172,44): error TS2339: Property 'id' does not exist on type 'Omit<Agent, "id" | "level" | "experience" | "experienceToNextLevel" | "status" | "currentAnimation" | "currentTask" | "workload" | "createdAt" | "updatedAt">'.
+components/profile/AgentPartyRow.tsx(145,36): error TS2339: Property 'tasksCompleted' does not exist on type 'Agent'.
+components/ui/Button.test.tsx(8,46): error TS2339: Property 'toBeInTheDocument' does not exist on type 'JestMatchers<HTMLElement>'.
+components/ui/Button.test.tsx(23,45): error TS2339: Property 'toHaveClass' does not exist on type 'JestMatchers<HTMLElement>'.
+components/ui/Button.test.tsx(26,47): error TS2339: Property 'toHaveClass' does not exist on type 'JestMatchers<HTMLElement>'.
+components/ui/Button.test.tsx(29,45): error TS2339: Property 'toHaveClass' does not exist on type 'JestMatchers<HTMLElement>'.
+components/ui/Button.test.tsx(34,46): error TS2339: Property 'toBeDisabled' does not exist on type 'JestMatchers<HTMLElement>'.
+components/ui/Button.test.tsx(38,24): error TS2322: Type '{ children: string; loading: true; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'loading' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+components/ui/Button.test.tsx(39,45): error TS2339: Property 'toBeDisabled' does not exist on type 'JestMatchers<HTMLElement>'.
+components/ui/Button.test.tsx(44,44): error TS2339: Property 'toHaveClass' does not exist on type 'JestMatchers<HTMLElement>'.
+components/ui/Button.test.tsx(49,43): error TS2339: Property 'toHaveClass' does not exist on type 'JestMatchers<HTMLElement>'.
+components/ui/Button.test.tsx(52,43): error TS2339: Property 'toHaveClass' does not exist on type 'JestMatchers<HTMLElement>'.
+lib/utils.test.ts(1,26): error TS2305: Module '"./utils"' has no exported member 'calculateXPPercentage'.
+lib/utils.test.ts(1,49): error TS2724: '"./utils"' has no exported member named 'getColorWithOpacity'. Did you mean 'getAgentColorWithOpacity'?

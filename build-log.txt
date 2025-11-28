@@ -1,0 +1,141 @@
+﻿
+> nexora@0.1.0 build
+> next build
+
+node.exe :  ΓÜá Warning: Next.js 
+inferred your workspace root, but 
+it may not be correct.
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" "C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~
+    + CategoryInfo          : 
+NotSpe    cified: ( ΓÜá Warning: 
+N...not b    e correct.:String) 
+[], RemoteExc    eption
+    + FullyQualifiedErrorId : 
+Native    CommandError
+ 
+ We detected multiple lockfiles 
+and selected the directory of 
+C:\Users\dell\package-lock.json as 
+the root directory.
+ To silence this warning, set 
+`turbopack.root` in your Next.js 
+config, or consider removing one 
+of the lockfiles if it's not 
+needed.
+   See https://nextjs.org/docs/app/
+api-reference/config/next-config-js
+/turbopack#root-directory for more 
+information.
+ Detected additional lockfiles: 
+   * C:\Users\dell\.gemini\antigrav
+ity\scratch\nexora\package-lock.jso
+n
+
+   Γû▓ Next.js 16.0.3 (Turbopack)
+
+   Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 
+1 errors:
+./.gemini/antigravity/scratch/nexor
+a/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\dell\.gemi
+ni\antigravity\scratch\nexora\app\g
+lobals.css:17:5: Unexpected }
+    at Input.error (.gemini/antigra
+vity/scratch/nexora/node_modules/po
+stcss/lib/input.js:135:16) [C:\User
+s\dell\.gemini\antigravity\scratch\
+nexora\.next\build\chunks\8edc1_2f8
+fd9bc._.js:4651:22]
+    at Parser.unexpectedClose (.gem
+ini/antigravity/scratch/nexora/node
+_modules/postcss/lib/parser.js:587:
+22) [C:\Users\dell\.gemini\antigrav
+ity\scratch\nexora\.next\build\chun
+ks\8edc1_2f8fd9bc._.js:5820:26]
+    at Parser.end (.gemini/antigrav
+ity/scratch/nexora/node_modules/pos
+tcss/lib/parser.js:330:12) [C:\User
+s\dell\.gemini\antigravity\scratch\
+nexora\.next\build\chunks\8edc1_2f8
+fd9bc._.js:5593:18]
+    at Parser.parse (.gemini/antigr
+avity/scratch/nexora/node_modules/p
+ostcss/lib/parser.js:456:16) [C:\Us
+ers\dell\.gemini\antigravity\scratc
+h\nexora\.next\build\chunks\8edc1_2
+f8fd9bc._.js:5704:26]
+    at parse (.gemini/antigravity/s
+cratch/nexora/node_modules/postcss/
+lib/parse.js:11:12) [C:\Users\dell\
+.gemini\antigravity\scratch\nexora\
+.next\build\chunks\8edc1_2f8fd9bc._
+.js:5853:16]
+    at new LazyResult (.gemini/anti
+gravity/scratch/nexora/node_modules
+/postcss/lib/lazy-result.js:165:16)
+ [C:\Users\dell\.gemini\antigravity
+\scratch\nexora\.next\build\chunks\
+8edc1_2f8fd9bc._.js:6105:24]
+    at Processor.process (.gemini/a
+ntigravity/scratch/nexora/node_modu
+les/postcss/lib/processor.js:53:14)
+ [C:\Users\dell\.gemini\antigravity
+\scratch\nexora\.next\build\chunks\
+8edc1_2f8fd9bc._.js:6572:20]
+    at transform (turbopack:///[tur
+bopack-node]/transforms/postcss.ts:
+70:51) [C:\Users\dell\.gemini\antig
+ravity\scratch\nexora\.next\build\c
+hunks\[root-of-the-server]__111c720
+6._.js:146:52]
+    at run (turbopack:///[turbopack
+-node]/ipc/evaluate.ts:92:29) [C:\U
+sers\dell\.gemini\antigravity\scrat
+ch\nexora\.next\build\chunks\[root-
+of-the-server]__0c078faf._.js:443:3
+7]
+    at run (turbopack:///[turbopack
+-node]/ipc/evaluate.ts:115:11) [C:\
+Users\dell\.gemini\antigravity\scra
+tch\nexora\.next\build\chunks\[root
+-of-the-server]__0c078faf._.js:464:
+25]
+
+Import trace:
+  Client Component Browser:
+    ./.gemini/antigravity/scratch/n
+exora/app/globals.css [Client 
+Component Browser]
+    ./.gemini/antigravity/scratch/n
+exora/app/layout.tsx [Server 
+Component]
+
+
+    at transform (turbopack:///[tur
+bopack-node]/transforms/postcss.ts:
+70:51) [C:\Users\dell\.gemini\antig
+ravity\scratch\nexora\.next\build\c
+hunks\[root-of-the-server]__111c720
+6._.js:146:52])
+    at run (turbopack:///[turbopack
+-node]/ipc/evaluate.ts:92:29) [C:\U
+sers\dell\.gemini\antigravity\scrat
+ch\nexora\.next\build\chunks\[root-
+of-the-server]__0c078faf._.js:443:3
+7])
+    at run (turbopack:///[turbopack
+-node]/ipc/evaluate.ts:115:11) [C:\
+Users\dell\.gemini\antigravity\scra
+tch\nexora\.next\build\chunks\[root
+-of-the-server]__0c078faf._.js:464:
+25])
